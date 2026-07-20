@@ -5,7 +5,7 @@ An interactive Streamlit app that explores the classic Iris dataset,
 trains & compares multiple classification algorithms, and lets the
 user make live predictions using the best performing model.
 
-Run with:  streamlit run app.py
+
 """
 
 import time
@@ -179,7 +179,6 @@ st.sidebar.markdown(
     """
 )
 st.sidebar.markdown("---")
-st.sidebar.caption("Built with Streamlit · Scikit-Learn · Plotly")
 
 results, scaler, best_name, split_data = train_all_models(test_size, random_state)
 
@@ -467,5 +466,3 @@ with tab4:
         pca_fig.update_layout(height=380)
         st.plotly_chart(pca_fig, use_container_width=True)
 
-st.markdown("---")
-st.caption("Iris Flower Classification Dashboard · Built with Streamlit, Scikit-Learn & Plotly")
