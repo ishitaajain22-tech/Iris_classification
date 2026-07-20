@@ -1,4 +1,4 @@
-# 🌸 Iris Flower Classification Dashboard
+# Iris Flower Classification Dashboard
 
 An interactive **Streamlit** dashboard that explores the classic Iris dataset,
 trains and compares multiple machine learning classifiers, and lets you make
@@ -64,10 +64,6 @@ The app is ready to deploy as-is on **Streamlit Community Cloud**:
 2. Go to [share.streamlit.io](https://share.streamlit.io), connect your repo,
    and set `app.py` as the entry point.
 3. Streamlit Cloud will install `requirements.txt` automatically and deploy your app.
-
-It also works on any platform that supports Streamlit apps (Render, Railway,
-Hugging Face Spaces, a Docker container, etc.) — just make sure the start
-command is `streamlit run app.py`.
 
 ## Dataset
 
